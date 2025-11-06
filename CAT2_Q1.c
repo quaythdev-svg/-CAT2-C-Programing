@@ -5,6 +5,15 @@ Registration Number:CT101/G/24892/24.
 Date:06/11/2025.
 Description:Printing elements of the scores array.
 */
+
+/*
+1.An array data structure in C that stores a fixed-size sequential collection of elements of the same data type. Elements are stored in contigous memory location and each element can be accessed using an index.
+
+2. int score [2] [2]={
+          {65,92}
+          {35,70}
+}
+*/
 #include <stdio.h> //pre-processor derivative printf().
 
 
@@ -26,3 +35,4 @@ int main() {
 
     return 0;
 }
+
